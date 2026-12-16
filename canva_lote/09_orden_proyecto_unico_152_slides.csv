@@ -1,0 +1,153 @@
+﻿pagina,dia,hora,slot,plantilla_origen,titulo,archivo_png,cta
+1,0,09:00,D00_Bienvenida_1,DAHdwvro5Yw,30 días de Retos OMMNL,001_D00_Bienvenida_1.png,Responde esta historia: ¿Te sumas? A) En familia · B) Por mi cuenta
+2,0,09:01,D00_Guia_2,DAHdw0Ur2Oo,¿Cómo jugarlo en casa?,002_D00_Guia_2.png,"Responde A, B o C: A) Primaria · B) Secundaria · C) Prepa / Solo yo"
+3,1,09:30,D01_0930_S1_Calentamiento,DAHdwqwXkok,Reparto justo entre hermanas,003_D01_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+4,1,09:31,D01_0930_S2_Reto,DAHdw3TMA5I,Nueve rectángulos iguales,004_D01_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+5,1,15:00,D01_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,005_D01_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+6,1,19:30,D01_1930_S1_SolCalentamiento,DAHdwmK8oGw,Reparto justo entre hermanas,006_D01_1930_S1_SolCalentamiento.png,
+7,1,19:31,D01_1930_S2_SolReto,DAHdw1KQI5I,Nueve rectángulos iguales,007_D01_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+8,2,09:30,D02_0930_S1_Calentamiento,DAHdwqwXkok,"Dos triángulos, mismo contorno",008_D02_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+9,2,09:31,D02_0930_S2_Reto,DAHdwqwXkok,La regla de la fiesta,009_D02_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+10,2,15:00,D02_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,010_D02_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+11,2,19:30,D02_1930_S1_SolCalentamiento,DAHdwmK8oGw,"Dos triángulos, mismo contorno",011_D02_1930_S1_SolCalentamiento.png,
+12,2,19:31,D02_1930_S2_SolReto,DAHdwmK8oGw,La regla de la fiesta,012_D02_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+13,3,09:30,D03_0930_S1_Calentamiento,DAHdw3TMA5I,Los dardos de Diana,013_D03_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+14,3,09:31,D03_0930_S2_Reto,DAHdw3TMA5I,Calcomanías en la multiplicación,014_D03_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+15,3,15:00,D03_1500_Hint,DAHdwkZrdXQ,Pensar es tu superpoder,015_D03_1500_Hint.png,Responde esta historia con 🔥 si ya lo intentaron
+16,3,19:30,D03_1930_S1_SolCalentamiento,DAHdw1KQI5I,Los dardos de Diana,016_D03_1930_S1_SolCalentamiento.png,
+17,3,19:31,D03_1930_S2_SolReto,DAHdw1KQI5I,Calcomanías en la multiplicación,017_D03_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+18,4,09:30,D04_0930_S1_Calentamiento,DAHdwqwXkok,Tres números que suman 7,018_D04_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+19,4,09:31,D04_0930_S2_Reto,DAHdwqwXkok,Armando 300 llaveros,019_D04_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+20,4,15:00,D04_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,020_D04_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+21,4,19:30,D04_1930_S1_SolCalentamiento,DAHdwmK8oGw,Tres números que suman 7,021_D04_1930_S1_SolCalentamiento.png,
+22,4,19:31,D04_1930_S2_SolReto,DAHdwmK8oGw,Armando 300 llaveros,022_D04_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+23,5,09:30,D05_0930_S1_Calentamiento,DAHdwqwXkok,Los 4 juguetes de Pepe,023_D05_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+24,5,09:31,D05_0930_S2_Reto,DAHdw3TMA5I,Dos triángulos en el rectángulo,024_D05_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+25,5,15:00,D05_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,025_D05_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+26,5,19:30,D05_1930_S1_SolCalentamiento,DAHdwmK8oGw,Los 4 juguetes de Pepe,026_D05_1930_S1_SolCalentamiento.png,
+27,5,19:31,D05_1930_S2_SolReto,DAHdw1KQI5I,Dos triángulos en el rectángulo,027_D05_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+28,6,09:30,D06_0930_S1_Calentamiento,DAHdw3TMA5I,El cruce de tres casas,028_D06_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+29,6,09:31,D06_0930_S2_Reto,DAHdw3TMA5I,La suma escondida del 3×3,029_D06_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+30,6,15:00,D06_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,030_D06_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+31,6,19:30,D06_1930_S1_SolCalentamiento,DAHdw1KQI5I,El cruce de tres casas,031_D06_1930_S1_SolCalentamiento.png,
+32,6,19:31,D06_1930_S2_SolReto,DAHdw1KQI5I,La suma escondida del 3×3,032_D06_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+33,7,09:30,D07_0930_S1_Calentamiento,DAHdw3TMA5I,Escalera de 6 cuadritos,033_D07_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+34,7,09:31,D07_0930_S2_Reto,DAHdwqwXkok,La bolsa de 30 galletas,034_D07_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+35,7,15:00,D07_1500_Hint,DAHdwkZrdXQ,La mejor pregunta no es la respuesta,035_D07_1500_Hint.png,Responde esta historia: A) Ya salió · B) Pensándolo · C) Quiero pista
+36,7,19:30,D07_1930_S1_SolCalentamiento,DAHdw1KQI5I,Escalera de 6 cuadritos,036_D07_1930_S1_SolCalentamiento.png,
+37,7,19:31,D07_1930_S2_SolReto,DAHdwmK8oGw,La bolsa de 30 galletas,037_D07_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+38,8,09:30,D08_0930_S1_Calentamiento,DAHdwqwXkok,Años con suma 9,038_D08_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+39,8,09:31,D08_0930_S2_Reto,DAHdwqwXkok,Pagando $15 con monedas,039_D08_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+40,8,15:00,D08_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,040_D08_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+41,8,19:30,D08_1930_S1_SolCalentamiento,DAHdwmK8oGw,Años con suma 9,041_D08_1930_S1_SolCalentamiento.png,
+42,8,19:31,D08_1930_S2_SolReto,DAHdwmK8oGw,Pagando $15 con monedas,042_D08_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+43,9,09:30,D09_0930_S1_Calentamiento,DAHdw3TMA5I,Las balanzas de Rita y Dita,043_D09_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+44,9,09:31,D09_0930_S2_Reto,DAHdw3TMA5I,Zigzag de siete triángulos,044_D09_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+45,9,15:00,D09_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,045_D09_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+46,9,19:30,D09_1930_S1_SolCalentamiento,DAHdw1KQI5I,Las balanzas de Rita y Dita,046_D09_1930_S1_SolCalentamiento.png,
+47,9,19:31,D09_1930_S2_SolReto,DAHdw1KQI5I,Zigzag de siete triángulos,047_D09_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+48,10,09:30,D10_0930_S1_Calentamiento,DAHdwqwXkok,Ronda de niñas,048_D10_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+49,10,09:31,D10_0930_S2_Reto,DAHdwqwXkok,El rectángulo de 40 cuadritos,049_D10_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+50,10,15:00,D10_1500_Hint,DAHdwkZrdXQ,¿Cuál es tu área favorita?,050_D10_1500_Hint.png,Responde: A) Geometría · B) Lógica · C) Números · D) Álgebra
+51,10,19:30,D10_1930_S1_SolCalentamiento,DAHdwmK8oGw,Ronda de niñas,051_D10_1930_S1_SolCalentamiento.png,
+52,10,19:31,D10_1930_S2_SolReto,DAHdwmK8oGw,El rectángulo de 40 cuadritos,052_D10_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+53,11,09:30,D11_0930_S1_Calentamiento,DAHdw3TMA5I,Cuadritos de tres colores,053_D11_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+54,11,09:31,D11_0930_S2_Reto,DAHdwqwXkok,Tres lados de un rectángulo,054_D11_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+55,11,15:00,D11_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,055_D11_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+56,11,19:30,D11_1930_S1_SolCalentamiento,DAHdw1KQI5I,Cuadritos de tres colores,056_D11_1930_S1_SolCalentamiento.png,
+57,11,19:31,D11_1930_S2_SolReto,DAHdwmK8oGw,Tres lados de un rectángulo,057_D11_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+58,12,09:30,D12_0930_S1_Calentamiento,DAHdw3TMA5I,El cubo desdoblado de Hansel,058_D12_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+59,12,09:31,D12_0930_S2_Reto,DAHdwqwXkok,El libro de 239 páginas,059_D12_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+60,12,15:00,D12_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,060_D12_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+61,12,19:30,D12_1930_S1_SolCalentamiento,DAHdw1KQI5I,El cubo desdoblado de Hansel,061_D12_1930_S1_SolCalentamiento.png,
+62,12,19:31,D12_1930_S2_SolReto,DAHdwmK8oGw,El libro de 239 páginas,062_D12_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+63,13,09:30,D13_0930_S1_Calentamiento,DAHdwqwXkok,Seis equipos iguales,063_D13_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+64,13,09:31,D13_0930_S2_Reto,DAHdwqwXkok,¿Quiénes estudiaron?,064_D13_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+65,13,15:00,D13_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,065_D13_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+66,13,19:30,D13_1930_S1_SolCalentamiento,DAHdwmK8oGw,Seis equipos iguales,066_D13_1930_S1_SolCalentamiento.png,
+67,13,19:31,D13_1930_S2_SolReto,DAHdwmK8oGw,¿Quiénes estudiaron?,067_D13_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+68,14,09:30,D14_0930_S1_Calentamiento,DAHdw3TMA5I,Mancha de tinta en la tabla,068_D14_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+69,14,09:31,D14_0930_S2_Reto,DAHdwqwXkok,Pares que no son múltiplos de 3,069_D14_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+70,14,15:00,D14_1500_Hint,DAHdwkZrdXQ,Rayar la hoja es hacer trampa... de la buena,070_D14_1500_Hint.png,Cuéntanos respondiendo esta historia en qué problema dibujaron hoy 👇
+71,14,19:30,D14_1930_S1_SolCalentamiento,DAHdw1KQI5I,Mancha de tinta en la tabla,071_D14_1930_S1_SolCalentamiento.png,
+72,14,19:31,D14_1930_S2_SolReto,DAHdwmK8oGw,Pares que no son múltiplos de 3,072_D14_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+73,15,09:30,D15_0930_S1_Calentamiento,DAHdwqwXkok,Turnos en la escuela,073_D15_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+74,15,09:31,D15_0930_S2_Reto,DAHdw3TMA5I,Dos círculos en un rectángulo,074_D15_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+75,15,15:00,D15_1500_Hint,DAHdwkZrdXQ,¡Ya vamos a la mitad!,075_D15_1500_Hint.png,Responde: A) Casi todos los días 🔥 · B) Varios ⭐ · C) Hoy empiezo 👋
+76,15,19:30,D15_1930_S1_SolCalentamiento,DAHdwmK8oGw,Turnos en la escuela,076_D15_1930_S1_SolCalentamiento.png,
+77,15,19:31,D15_1930_S2_SolReto,DAHdw1KQI5I,Dos círculos en un rectángulo,077_D15_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+78,16,09:30,D16_0930_S1_Calentamiento,DAHdwqwXkok,Los gatos de la abuela,078_D16_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+79,16,09:31,D16_0930_S2_Reto,DAHdwqwXkok,Clases de piano,079_D16_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+80,16,15:00,D16_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,080_D16_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+81,16,19:30,D16_1930_S1_SolCalentamiento,DAHdwmK8oGw,Los gatos de la abuela,081_D16_1930_S1_SolCalentamiento.png,
+82,16,19:31,D16_1930_S2_SolReto,DAHdwmK8oGw,Clases de piano,082_D16_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+83,17,09:30,D17_0930_S1_Calentamiento,DAHdw3TMA5I,Cuadrado dentro de cuadrado,083_D17_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+84,17,09:31,D17_0930_S2_Reto,DAHdwqwXkok,Ocho equipos parejos,084_D17_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+85,17,15:00,D17_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,085_D17_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+86,17,19:30,D17_1930_S1_SolCalentamiento,DAHdw1KQI5I,Cuadrado dentro de cuadrado,086_D17_1930_S1_SolCalentamiento.png,
+87,17,19:31,D17_1930_S2_SolReto,DAHdwmK8oGw,Ocho equipos parejos,087_D17_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+88,18,09:30,D18_0930_S1_Calentamiento,DAHdwqwXkok,El número que sobra,088_D18_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+89,18,09:31,D18_0930_S2_Reto,DAHdwqwXkok,La bolsa de dulces,089_D18_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+90,18,15:00,D18_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,090_D18_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+91,18,19:30,D18_1930_S1_SolCalentamiento,DAHdwmK8oGw,El número que sobra,091_D18_1930_S1_SolCalentamiento.png,
+92,18,19:31,D18_1930_S2_SolReto,DAHdwmK8oGw,La bolsa de dulces,092_D18_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+93,19,09:30,D19_0930_S1_Calentamiento,DAHdw3TMA5I,Las tiras de madera de Azucena,093_D19_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+94,19,09:31,D19_0930_S2_Reto,DAHdwqwXkok,Dispensadores mal etiquetados,094_D19_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+95,19,15:00,D19_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,095_D19_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+96,19,19:30,D19_1930_S1_SolCalentamiento,DAHdw1KQI5I,Las tiras de madera de Azucena,096_D19_1930_S1_SolCalentamiento.png,
+97,19,19:31,D19_1930_S2_SolReto,DAHdwmK8oGw,Dispensadores mal etiquetados,097_D19_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+98,20,09:30,D20_0930_S1_Calentamiento,DAHdwqwXkok,La cubeta de Cecilia,098_D20_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+99,20,09:31,D20_0930_S2_Reto,DAHdw3TMA5I,La figura de 8 semicírculos,099_D20_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+100,20,15:00,D20_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,100_D20_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+101,20,19:30,D20_1930_S1_SolCalentamiento,DAHdwmK8oGw,La cubeta de Cecilia,101_D20_1930_S1_SolCalentamiento.png,
+102,20,19:31,D20_1930_S2_SolReto,DAHdw1KQI5I,La figura de 8 semicírculos,102_D20_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+103,21,09:30,D21_0930_S1_Calentamiento,DAHdwqwXkok,Cortes en el hilo,103_D21_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+104,21,09:31,D21_0930_S2_Reto,DAHdwqwXkok,Mesas y sillas del restaurante,104_D21_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+105,21,15:00,D21_1500_Hint,DAHdwkZrdXQ,Casi nunca hay un solo camino,105_D21_1500_Hint.png,Responde esta historia y cuéntanos tu método diferente 👇
+106,21,19:30,D21_1930_S1_SolCalentamiento,DAHdwmK8oGw,Cortes en el hilo,106_D21_1930_S1_SolCalentamiento.png,
+107,21,19:31,D21_1930_S2_SolReto,DAHdwmK8oGw,Mesas y sillas del restaurante,107_D21_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+108,22,09:30,D22_0930_S1_Calentamiento,DAHdw3TMA5I,Dos rectángulos encajados,108_D22_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+109,22,09:31,D22_0930_S2_Reto,DAHdw3TMA5I,Suma secreta de letras,109_D22_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+110,22,15:00,D22_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,110_D22_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+111,22,19:30,D22_1930_S1_SolCalentamiento,DAHdw1KQI5I,Dos rectángulos encajados,111_D22_1930_S1_SolCalentamiento.png,
+112,22,19:31,D22_1930_S2_SolReto,DAHdw1KQI5I,Suma secreta de letras,112_D22_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+113,23,09:30,D23_0930_S1_Calentamiento,DAHdwqwXkok,El despiste de Raquel,113_D23_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+114,23,09:31,D23_0930_S2_Reto,DAHdwqwXkok,Ceros y unos en fila,114_D23_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+115,23,15:00,D23_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,115_D23_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+116,23,19:30,D23_1930_S1_SolCalentamiento,DAHdwmK8oGw,El despiste de Raquel,116_D23_1930_S1_SolCalentamiento.png,
+117,23,19:31,D23_1930_S2_SolReto,DAHdwmK8oGw,Ceros y unos en fila,117_D23_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+118,24,09:30,D24_0930_S1_Calentamiento,DAHdwqwXkok,Cortando la tira de números,118_D24_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+119,24,09:31,D24_0930_S2_Reto,DAHdwqwXkok,El promedio del examen,119_D24_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+120,24,15:00,D24_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,120_D24_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+121,24,19:30,D24_1930_S1_SolCalentamiento,DAHdwmK8oGw,Cortando la tira de números,121_D24_1930_S1_SolCalentamiento.png,
+122,24,19:31,D24_1930_S2_SolReto,DAHdwmK8oGw,El promedio del examen,122_D24_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+123,25,09:30,D25_0930_S1_Calentamiento,DAHdwqwXkok,Las tres puertas del león,123_D25_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+124,25,09:31,D25_0930_S2_Reto,DAHdw3TMA5I,El cuadrado doblado al centro,124_D25_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+125,25,15:00,D25_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,125_D25_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+126,25,19:30,D25_1930_S1_SolCalentamiento,DAHdwmK8oGw,Las tres puertas del león,126_D25_1930_S1_SolCalentamiento.png,
+127,25,19:31,D25_1930_S2_SolReto,DAHdw1KQI5I,El cuadrado doblado al centro,127_D25_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+128,26,09:30,D26_0930_S1_Calentamiento,DAHdwqwXkok,Las dos tarjetas de Laura,128_D26_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+129,26,09:31,D26_0930_S2_Reto,DAHdwqwXkok,Tres generaciones sin impares,129_D26_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+130,26,15:00,D26_1500_Hint,DAHdwkZrdXQ,Últimos 5 días del Reto,130_D26_1500_Hint.png,Responde con 🚀 si van por los últimos 5 retos
+131,26,19:30,D26_1930_S1_SolCalentamiento,DAHdwmK8oGw,Las dos tarjetas de Laura,131_D26_1930_S1_SolCalentamiento.png,
+132,26,19:31,D26_1930_S2_SolReto,DAHdwmK8oGw,Tres generaciones sin impares,132_D26_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+133,27,09:30,D27_0930_S1_Calentamiento,DAHdw3TMA5I,De rectángulo a cuadrado,133_D27_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+134,27,09:31,D27_0930_S2_Reto,DAHdwqwXkok,El cofre de los piratas,134_D27_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+135,27,15:00,D27_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,135_D27_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+136,27,19:30,D27_1930_S1_SolCalentamiento,DAHdw1KQI5I,De rectángulo a cuadrado,136_D27_1930_S1_SolCalentamiento.png,
+137,27,19:31,D27_1930_S2_SolReto,DAHdwmK8oGw,El cofre de los piratas,137_D27_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+138,28,09:30,D28_0930_S1_Calentamiento,DAHdwqwXkok,Los triates y su hermano Pablo,138_D28_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+139,28,09:31,D28_0930_S2_Reto,DAHdwqwXkok,La máquina de canicas,139_D28_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+140,28,15:00,D28_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,140_D28_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+141,28,19:30,D28_1930_S1_SolCalentamiento,DAHdwmK8oGw,Los triates y su hermano Pablo,141_D28_1930_S1_SolCalentamiento.png,
+142,28,19:31,D28_1930_S2_SolReto,DAHdwmK8oGw,La máquina de canicas,142_D28_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+143,29,09:30,D29_0930_S1_Calentamiento,DAHdw3TMA5I,Tres canguros sin vecinos,143_D29_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+144,29,09:31,D29_0930_S2_Reto,DAHdwqwXkok,La carrera de Tomás y Juan,144_D29_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+145,29,15:00,D29_1500_Hint,DAHdwkZrdXQ,¿Necesitas un empujón?,145_D29_1500_Hint.png,Responde esta historia: A) ¡Ya salió! · B) Espero las 7:30 PM
+146,29,19:30,D29_1930_S1_SolCalentamiento,DAHdw1KQI5I,Tres canguros sin vecinos,146_D29_1930_S1_SolCalentamiento.png,
+147,29,19:31,D29_1930_S2_SolReto,DAHdwmK8oGw,La carrera de Tomás y Juan,147_D29_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo
+148,30,09:30,D30_0930_S1_Calentamiento,DAHdw3TMA5I,Cuatro pelotas en la balanza,148_D30_0930_S1_Calentamiento.png,Responde esta historia con tu resultado 👇
+149,30,09:31,D30_0930_S2_Reto,DAHdwqwXkok,El teléfono incompleto,149_D30_0930_S2_Reto.png,Responde esta historia con tu resultado · ¡nadie más lo ve!
+150,30,15:00,D30_1500_Hint,DAHdwkZrdXQ,30 días pensando juntos,150_D30_1500_Hint.png,"Responde: A) ¡Temporada 2 ya! 🔥 · B) Sí, con nivel prepa 🚀"
+151,30,19:30,D30_1930_S1_SolCalentamiento,DAHdw1KQI5I,Cuatro pelotas en la balanza,151_D30_1930_S1_SolCalentamiento.png,
+152,30,19:31,D30_1930_S2_SolReto,DAHdwmK8oGw,El teléfono incompleto,152_D30_1930_S2_SolReto.png,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo

@@ -1,0 +1,10 @@
+# Archivos pesados / respaldos locales que no necesita GitHub Actions ni GitHub Pages
+fuentes_omm/
+descargas_canva/
+automatizacion/slides/
+canva_lote/figuras/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+Thumbs.db

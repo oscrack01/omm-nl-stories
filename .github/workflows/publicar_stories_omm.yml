@@ -1,0 +1,88 @@
+# Publicacion 100% automatica y gratuita de Instagram Stories para @omm_nl
+# Incluye cron principal + cron de respaldo (absorbe retrasos de GitHub Actions) y modo de prueba con 1 clic.
+name: Publicar Stories Diarias OMMNL
+
+on:
+  schedule:
+    # Monterrey, Nuevo Leon (UTC-6 permanente):
+    - cron: "0 15 * * *"   # 09:00 CST (Dia 0 Bienvenida + Guia)
+    - cron: "30 15 * * *"  # 09:30 CST (Manana: Nivel 1 + Nivel 2)
+    - cron: "5 16 * * *"   # 10:05 CST (Respaldo manana por si hay retraso de cron)
+    - cron: "0 21 * * *"   # 15:00 CST (Intermedia: HINT / Motivacion)
+    - cron: "35 21 * * *"  # 15:35 CST (Respaldo 3:00 PM)
+    - cron: "30 1 * * *"   # 19:30 CST (Noche: Soluciones 1 + 2)
+    - cron: "5 2 * * *"    # 20:05 CST (Respaldo noche)
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "Accion a ejecutar"
+        required: true
+        default: "check-auth"
+        type: choice
+        options:
+          - check-auth
+          - dry-run
+          - publicar
+      ahora_cst:
+        description: "Solo para dry-run: fecha/hora Monterrey simulada (ej. 2026-12-20T09:30)"
+        required: false
+        default: ""
+        type: string
+      ventana:
+        description: "Ventana de tolerancia en minutos"
+        required: false
+        default: "90"
+        type: string
+
+concurrency:
+  group: publicar-stories-omm
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clonar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ejecutar publicador de Stories OMMNL
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_API_HOST: ${{ vars.IG_API_HOST || 'graph.facebook.com' }}
+          IG_GRAPH_VERSION: ${{ vars.IG_GRAPH_VERSION || 'v22.0' }}
+        run: |
+          MODO="${{ inputs.modo || 'publicar' }}"
+          VENTANA="${{ inputs.ventana || '90' }}"
+          AHORA="${{ inputs.ahora_cst }}"
+          if [ "$MODO" = "check-auth" ]; then
+            python automatizacion/publicar_stories_ig.py --check-auth
+          elif [ "$MODO" = "dry-run" ]; then
+            if [ -n "$AHORA" ]; then
+              python automatizacion/publicar_stories_ig.py --dry-run --ventana "$VENTANA" --ahora "$AHORA"
+            else
+              python automatizacion/publicar_stories_ig.py --dry-run --ventana "$VENTANA"
+            fi
+          else
+            python automatizacion/publicar_stories_ig.py --ventana "$VENTANA"
+          fi
+
+      - name: Guardar estado PUBLICADO en schedule_30_dias.csv
+        if: always()
+        run: |
+          git config user.name "OMMNL Bot"
+          git config user.email "bot@ommnl.org"
+          git add automatizacion/schedule_30_dias.csv
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: marcar stories publicadas"
+            git pull --rebase
+            git push
+          fi

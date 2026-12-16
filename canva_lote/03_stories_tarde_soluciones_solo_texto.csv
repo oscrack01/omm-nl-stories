@@ -1,0 +1,174 @@
+﻿id,dia_num,dia_tag,nivel,area,titulo,respuesta,solucion,idea_clave,pie_story,cta_interaccion,archivo_figura,canva_media_id
+D01-F,01,SOLUCIÓN · DÍA 01,NIVEL 1 · CALENTAMIENTO,ARITMÉTICA,Reparto justo entre hermanas,Respuesta: $2 a cada hermana,"Marcela tiene $10 más que cada una de sus hermanas.
+
+Si repartimos esos $10 extras en partes iguales entre las 5 hermanas (Marcela + 4 hermanas), tocan $10 ÷ 5 = $2 para cada una.
+
+Comprobación: cada hermana queda con $10 + $2 = $12, y Marcela con $20 − $8 = $12.","En vez de sumar todo, a veces es más rápido repartir solo la diferencia.",Siguiente historia: Solución del Reto →,,,
+D02-F,02,SOLUCIÓN · DÍA 02,NIVEL 1 · CALENTAMIENTO,GEOMETRÍA,"Dos triángulos, mismo contorno",Respuesta: 9 cm,"1) El perímetro del primer triángulo es 6 + 10 + 11 = 27 cm.
+2) Como el segundo triángulo tiene sus 3 lados iguales y el mismo perímetro, dividimos 27 ÷ 3 = 9 cm.",Cambiar la forma no cambia el largo total del contorno.,Siguiente historia: Solución del Reto →,,,
+D02-R,02,SOLUCIÓN · DÍA 02,NIVEL 2 · RETO,COMBINATORIA,La regla de la fiesta,Respuesta: 19 personas,"• Si llegara una mujer más, seguro repetiría mes: eso significa que ya están los 12 meses ocupados → hay 12 mujeres.
+• Si llegara un hombre más, seguro repetiría día de la semana: ya están los 7 días ocupados → hay 7 hombres.
+• En total hay 12 + 7 = 19 personas.","Si agregar uno más garantiza repetición, es porque ya están llenos todos los 'espacios' disponibles.",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D04-F,04,SOLUCIÓN · DÍA 04,NIVEL 1 · CALENTAMIENTO,NÚMEROS,Tres números que suman 7,Respuesta: 8,"Si los tres números son enteros positivos distintos, los más chicos posibles son 1, 2 y 3 (suman 6).
+
+Para llegar a 7, solo podemos subir en 1 al mayor: 1, 2 y 4.
+(Si subimos 1 o 2, se repetiría un número.)
+
+Su multiplicación es 1 × 2 × 4 = 8.",Probar primero los casos más pequeños ayuda a ver rápido si existe una sola solución.,Siguiente historia: Solución del Reto →,,,
+D04-R,04,SOLUCIÓN · DÍA 04,NIVEL 2 · RETO,ARITMÉTICA,Armando 300 llaveros,Respuesta: 6 horas,"1) 4 personas durante 9 horas equivalen a 4 × 9 = 36 horas de trabajo de una sola persona.
+2) Si ahora ese mismo trabajo se reparte entre 6 personas, cada una trabaja:
+36 ÷ 6 = 6 horas.
+
+(Nota: ni siquiera necesitamos usar el número 300.)",Convertir el trabajo total a 'horas de 1 persona' evita confundir reglas de tres.,Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D05-F,05,SOLUCIÓN · DÍA 05,NIVEL 1 · CALENTAMIENTO,COMBINATORIA,Los 4 juguetes de Pepe,Respuesta: 4 maneras,"Como el barco y el muñeco deben tocar al carro, el carro va en medio de ellos dos. Hay 2 bloques posibles:
+• [Barco - Carro - Muñeco]
+• [Muñeco - Carro - Barco]
+
+En cada caso, la pelota puede ir al inicio o al final (2 lugares).
+Total: 2 × 2 = 4 maneras.","Cuando varios elementos deben ir juntos, agrúpalos como si fueran un solo bloque.",Siguiente historia: Solución del Reto →,,,
+D07-R,07,SOLUCIÓN · DÍA 07,NIVEL 2 · RETO,ARITMÉTICA,La bolsa de 30 galletas,Respuesta: 16 galletas,"1) Entre las tres pagaron $8 + $5 + $2 = $15 por 30 galletas.
+2) Eso significa que cada peso compra 30 ÷ 15 = 2 galletas.
+3) Como Fernanda puso $8, le tocan 8 × 2 = 16 galletas.",Encontrar el valor de 'una unidad' (cuántas galletas por 1 peso) hace cualquier reparto proporcional muy fácil.,Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D08-F,08,SOLUCIÓN · DÍA 08,NIVEL 1 · CALENTAMIENTO,NÚMEROS,Años con suma 9,Respuesta: 2025,"Queremos el menor año mayor que 2016 cuyos dígitos sumen 9.
+
+Si dejamos '20__' al inicio, los últimos dos dígitos deben sumar 9 − 2 = 7.
+Después del 16, el siguiente par que suma 7 es 25 (2 + 5 = 7).
+
+El año es 2025.","Para encontrar el siguiente número más cercano, modifica lo menos posible las cifras de la izquierda.",Siguiente historia: Solución del Reto →,,,
+D08-R,08,SOLUCIÓN · DÍA 08,NIVEL 2 · RETO,COMBINATORIA,Pagando $15 con monedas,Respuesta: 18 maneras,"Ordenamos por la cantidad de monedas de $5 (lo que falte tras elegir las de $2 se completa con monedas de $1):
+• 3 de $5 (falta $0): 0 de $2 → 1 manera.
+• 2 de $5 (falta $5): 0, 1 o 2 de $2 → 3 maneras.
+• 1 de $5 (falta $10): de 0 a 5 de $2 → 6 maneras.
+• 0 de $5 (falta $15): de 0 a 7 de $2 → 8 maneras.
+
+Total: 1 + 3 + 6 + 8 = 18 maneras.","En conteo, ordenar por casos (empezando por la moneda más grande) evita olvidar o repetir combinaciones.",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D10-F,10,SOLUCIÓN · DÍA 10,NIVEL 1 · CALENTAMIENTO,COMBINATORIA,Ronda de niñas,Respuesta: 11 niñas,"• Si Gaby es la 4ª a la izquierda de Vero, hay 3 niñas entre ellas por ese lado.
+• Si Gaby es la 7ª a la derecha de Vero, hay 6 niñas entre ellas por el otro lado.
+
+Sumamos a todas: 3 + 6 + Vero + Gaby = 11 niñas.","Al contar posiciones, cuida no contar dos veces a los extremos (ni olvidarlos).",Siguiente historia: Solución del Reto →,,,
+D10-R,10,SOLUCIÓN · DÍA 10,NIVEL 2 · RETO,NÚMEROS,El rectángulo de 40 cuadritos,Respuesta: 32 cuadritos,"1) 1 columna coloreada + un número par sin colorear = total IMPAR de columnas (mayor que 1).
+2) Las formas de armar 40 cuadritos son 1×40, 2×20, 4×10 y 5×8.
+3) El único número impar mayor que 1 ahí es 5 → hay 5 columnas de 8 cuadritos cada una.
+4) Quedaron 4 columnas sin colorear: 4 × 8 = 32 cuadritos.",Las pistas de 'par o impar' combinadas con divisores eliminan casi todas las opciones de golpe.,Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D11-R,11,SOLUCIÓN · DÍA 11,NIVEL 2 · RETO,ÁLGEBRA,Tres lados de un rectángulo,Respuesta: 56 cm,"• Monserrat sumó 2 lados largos + 1 corto = 44 cm.
+• Isabela sumó 1 lado largo + 2 cortos = 40 cm.
+
+Si juntamos ambas sumas: 3 largos + 3 cortos = 84 cm.
+Dividiendo entre 3: 1 largo + 1 corto = 28 cm.
+El perímetro (2 largos + 2 cortos) es 2 × 28 = 56 cm.",Sumar dos pistas simétricas suele dar directamente lo que buscas sin despejar incógnitas.,Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D12-R,12,SOLUCIÓN · DÍA 12,NIVEL 2 · RETO,ARITMÉTICA,El libro de 239 páginas,Respuesta: Miércoles,"1) En cada semana completa lee: (5 × 3) + (2 × 5) = 15 + 10 = 25 páginas.
+2) En 9 semanas completas (de domingo a sábado) lee 9 × 25 = 225 páginas. Termina la semana 9 un sábado.
+3) Le faltan 239 − 225 = 14 páginas:
+Domingo (−5 → quedan 9), lunes (−3 → 6), martes (−3 → 3), miércoles (−3 → 0).
+
+Termina el miércoles.","En procesos que se repiten por ciclos (semanas), avanza en bloques grandes y cuenta a mano solo el final.",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D13-F,13,SOLUCIÓN · DÍA 13,NIVEL 1 · CALENTAMIENTO,NÚMEROS,Seis equipos iguales,Respuesta: 4 niños,"1) En total hay 13 + 19 = 32 niños inscritos.
+2) Para formar 6 equipos iguales necesitamos un múltiplo de 6: 6×5 = 30 (no alcanza), 6×6 = 36 (sí alcanza).
+3) Faltan 36 − 32 = 4 niños.","Cuando repartes en grupos exactos, busca el siguiente múltiplo del número de grupos.",Siguiente historia: Solución del Reto →,,,
+D13-R,13,SOLUCIÓN · DÍA 13,NIVEL 2 · RETO,COMBINATORIA,¿Quiénes estudiaron?,Respuesta: 1 amigo (Gabriela),"Como todos dicen un número distinto, a lo más UNO puede decir la verdad; eso quiere decir que estudiaron 0 o 1.
+
+• Si estudiaron 0, Octavio ('0') diría la verdad, ¡pero entonces sí habría estudiado! (Contradicción).
+• Si estudió 1, solo Gabriela ('1') dice la verdad y los otros 4 mienten. ¡Todo cuadra!","Cuando varias afirmaciones se contradicen entre sí, a lo más una puede ser verdadera.",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D14-R,14,SOLUCIÓN · DÍA 14,NIVEL 2 · RETO,NÚMEROS,Pares que no son múltiplos de 3,Respuesta: 250 números,"1) Múltiplos de 2 (pares) del 1 al 750: 750 ÷ 2 = 375.
+2) Los que además son múltiplos de 3 son los múltiplos de 6: 750 ÷ 6 = 125.
+3) Quitamos esos 125 para quedarnos solo con los que NO son múltiplos de 3:
+375 − 125 = 250.","Para contar lo que cumple A pero NO B, cuenta todos los de A y resta los que cumplen ambos.",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D15-F,15,SOLUCIÓN · DÍA 15,NIVEL 1 · CALENTAMIENTO,COMBINATORIA,Turnos en la escuela,Respuesta: 3 días,"1) Son 5 días y cada día van 2 personas → en total hay 5 × 2 = 10 turnos en la semana.
+2) Entre María y Cristina cubren 3 + 4 = 7 turnos.
+3) Los turnos restantes son de Natalia: 10 − 7 = 3 días.",Contar el total de dos formas (por días y por personas) ahorra armar el calendario completo.,Siguiente historia: Solución del Reto →,,,
+D16-F,16,SOLUCIÓN · DÍA 16,NIVEL 1 · CALENTAMIENTO,ARITMÉTICA,Los gatos de la abuela,Respuesta: 8 días,"1) Comida para 4 gatos durante 12 días = 4 × 12 = 48 porciones diarias.
+2) Ahora tiene 4 + 2 = 6 gatos.
+3) Las 48 porciones alcanzan para 48 ÷ 6 = 8 días.","Al compartir una reserva fija entre más integrantes, calcula primero el total de porciones.",Siguiente historia: Solución del Reto →,,,
+D16-R,16,SOLUCIÓN · DÍA 16,NIVEL 2 · RETO,ÁLGEBRA,Clases de piano,Respuesta: 10 semanas,"1) Cada 2 semanas completas:
+   • Diego va a 4 clases (2 lunes y 2 jueves).
+   • Ana va a 1 clase (solo el primer lunes).
+2) Así, Diego le saca 4 − 1 = 3 clases de ventaja cada 2 semanas.
+3) Para juntar 15 clases de ventaja necesita 15 ÷ 3 = 5 bloques de 2 semanas = 10 semanas.","Cuando dos rutinas tienen distintos ritmos, agrúpalas en un ciclo común (aquí, cada 2 semanas).",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D17-R,17,SOLUCIÓN · DÍA 17,NIVEL 2 · RETO,NÚMEROS,Ocho equipos parejos,Respuesta: 18 personas,"1) Como hay 8 equipos iguales, el total de hombres debe ser múltiplo de 8.
+2) Ya hay 19 hombres; el siguiente múltiplo de 8 es 24 (3 hombres por equipo).
+3) Como cada equipo tiene igual cantidad de mujeres, también necesitamos 24 mujeres.
+4) Faltan (24 − 19) = 5 hombres y (24 − 11) = 13 mujeres → 5 + 13 = 18 personas.","Separar las condiciones por grupo (primero los hombres, luego las mujeres) despeja el mínimo de inmediato.",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D18-F,18,SOLUCIÓN · DÍA 18,NIVEL 1 · CALENTAMIENTO,NÚMEROS,El número que sobra,Respuesta: El 4,"Con 1, 3, 5 y 7 logramos: 1 + 7 = 8 y 3 + 5 = 8, así que sobra el 4.
+
+¿Por qué es el único posible? Si usaras el 4 (par), tendría que sumarse con un impar (resultado impar), pero los otros dos números serían impares y su suma es par. ¡Imposible!",Fijarse en pares e impares suele mostrar al instante qué casos son imposibles.,Siguiente historia: Solución del Reto →,,,
+D18-R,18,SOLUCIÓN · DÍA 18,NIVEL 2 · RETO,ARITMÉTICA,La bolsa de dulces,Respuesta: 50%,"Imaginemos que la bolsa tiene 12 dulces.
+• En reparto parejo, a cada uno le tocarían 12 ÷ 4 = 3 dulces.
+• Cada hermano mayor tomó 2/3 de 3 = 2 dulces.
+• Entre los tres mayores tomaron 3 × 2 = 6 dulces.
+• Al hermano menor le quedaron 12 − 6 = 6 dulces, o sea, la mitad: 50%.","Cuando un problema pregunta porcentajes sin dar la cantidad total, ¡inventa un total cómodo (como 12 o 100)!",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D19-R,19,SOLUCIÓN · DÍA 19,NIVEL 2 · RETO,COMBINATORIA,Dispensadores mal etiquetados,Respuesta: 1 dulce,"¡Basta sacar 1 solo dulce del dispensador que dice 'Surtido'!
+
+Como su etiqueta está mal, ese dispensador NO puede ser surtido: es de un solo sabor. Por ejemplo, si sale limón → ese es el de Limón.
+
+Entonces el que dice 'Cereza' no puede ser cereza ni limón → es el Surtido. Y el que dice 'Limón' tiene que ser el de Cereza.",Empieza siempre por la pista más restrictiva: saber qué NO es el 'Surtido' resuelve los tres.,Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D20-F,20,SOLUCIÓN · DÍA 20,NIVEL 1 · CALENTAMIENTO,ARITMÉTICA,La cubeta de Cecilia,Respuesta: 8 litros,"1) La mitad equivale a 2/4 de la cubeta.
+2) Al pasar de 2/4 a 3/4, subió exactamente 1/4 de la cubeta.
+3) Como 1/4 son 2 litros, la cubeta completa (4 cuartos) guarda 4 × 2 = 8 litros.",Escribir las fracciones con el mismo denominador (1/2 = 2/4) hace la resta instantánea.,Siguiente historia: Solución del Reto →,,,
+D21-F,21,SOLUCIÓN · DÍA 21,NIVEL 1 · CALENTAMIENTO,COMBINATORIA,Cortes en el hilo,Respuesta: 16 pedazos,"1) Para sacar 9 pedazos se hacen 8 marcas (en 1/9, 2/9, ..., 8/9).
+2) Para sacar 8 pedazos se hacen 7 marcas (en 1/8, 2/8, ..., 7/8).
+3) Como 8 y 9 no comparten divisores mayores que 1, ninguna marca coincide.
+4) En total se hacen 8 + 7 = 15 cortes, que producen 15 + 1 = 16 pedazos.","Cada corte nuevo divide un pedazo en dos, así que el total de pedazos siempre es (cortes + 1).",Siguiente historia: Solución del Reto →,,,
+D21-R,21,SOLUCIÓN · DÍA 21,NIVEL 2 · RETO,ÁLGEBRA,Mesas y sillas del restaurante,Respuesta: 10 mesas,"• Acomodo 1: 3 sillas por mesa → sobran 4 sillas.
+• Acomodo 2: 4 sillas por mesa → faltan 6 sillas.
+
+Para subir de 3 a 4 sillas en cada mesa necesitamos usar las 4 que sobraban y todavía pedir 6 más: ¡10 sillas en total!
+Como es 1 silla extra por mesa, hay 10 mesas (y 34 sillas).",Comparar lo que sobra y lo que falta al cambiar el reparto en 1 por unidad da directo el número de grupos.,Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D23-F,23,SOLUCIÓN · DÍA 23,NIVEL 1 · CALENTAMIENTO,ARITMÉTICA,El despiste de Raquel,Respuesta: 1917,"1) Como sumó 201 en vez de 102, se pasó por 201 − 102 = 99.
+2) Para corregir, restamos 99 a 2016 (un truco rápido: resta 100 y suma 1):
+2016 − 100 + 1 = 1917.",Restar 99 es lo mismo que restar 100 y devolver 1: ¡un atajo genial para cálculo mental!,Siguiente historia: Solución del Reto →,,,
+D23-R,23,SOLUCIÓN · DÍA 23,NIVEL 2 · RETO,COMBINATORIA,Ceros y unos en fila,Respuesta: 202 dígitos,"Buscamos la cadena MÁS LARGA posible sin dos ceros juntos.
+
+Para aprovechar al máximo los 100 unos como separadores, los alternamos empezando y terminando en cero:
+0 1 0 1 0 1 ... 0 1 0
+
+Ahí usamos 100 unos y 101 ceros = 201 dígitos sin ceros seguidos.
+Con 1 dígito más (202), ¡es imposible evitar dos ceros juntos!","Cuando te pidan asegurar algo 'con 100% de certeza', diseña primero el peor caso posible y súmale 1.",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D24-F,24,SOLUCIÓN · DÍA 24,NIVEL 1 · CALENTAMIENTO,NÚMEROS,Cortando la tira de números,Respuesta: 2975,"1) Para evitar números enormes, partimos las 10 cifras en tamaños lo más cortos posible: 3, 3 y 4 dígitos.
+2) Conviene que el número de 4 dígitos empiece con la cifra más pequeña disponible (el 1).
+3) Cortamos así: 258 | 1953 | 764.
+4) Suma: 258 + 1953 + 764 = 2975.","En sumas mínimas, evita números con muchas cifras y coloca el dígito más pequeño en la posición de mayor valor (los miles).",Siguiente historia: Solución del Reto →,,,
+D24-R,24,SOLUCIÓN · DÍA 24,NIVEL 2 · RETO,ARITMÉTICA,El promedio del examen,Respuesta: 3,"Imaginemos que presentaron 10 estudiantes:
+1) Si su promedio general fue 6, sus calificaciones suman 10 × 6 = 60 puntos.
+2) Los 6 que aprobaron (60%) tuvieron promedio 8 → suman 6 × 8 = 48 puntos.
+3) Los 4 que no aprobaron suman 60 − 48 = 12 puntos.
+4) Su promedio es 12 ÷ 4 = 3.","En problemas de promedios, piensa siempre en la SUMA total (promedio × cantidad de datos).",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D25-F,25,SOLUCIÓN · DÍA 25,NIVEL 1 · CALENTAMIENTO,COMBINATORIA,Las tres puertas del león,Respuesta: En la habitación 3,"La Puerta 3 es claramente falsa (4 ≠ 6). Probemos los 3 casos:
+• Si está en la 1: la Puerta 1 y la Puerta 2 serían verdaderas (2 verdades, no vale).
+• Si está en la 2: las tres puertas serían falsas (0 verdades, no vale).
+• Si está en la 3: solo la Puerta 2 dice la verdad (¡exactamente 1!).
+
+El león está en la habitación 3.","Cuando solo hay 3 posibilidades, probar cada una y descartar las que fallan es rápido y 100% seguro.",Siguiente historia: Solución del Reto →,,,
+D26-F,26,SOLUCIÓN · DÍA 26,NIVEL 1 · CALENTAMIENTO,ÁLGEBRA,Las dos tarjetas de Laura,Respuesta: 7,"1) Como las dos tarjetas suman igual y juntas dan 32, cada tarjeta suma 32 ÷ 2 = 16.
+2) Detrás del 5 hay 16 − 5 = 11, y detrás del 12 hay 16 − 12 = 4.
+3) La resta es 11 − 4 = 7.
+
+Atajo genial: ¡siempre es igual a 12 − 5 = 7, sin importar el 32!","Si dos parejas tienen la misma suma, la diferencia atrás siempre compensa exactamente a la diferencia adelante.",Siguiente historia: Solución del Reto →,,,
+D26-R,26,SOLUCIÓN · DÍA 26,NIVEL 2 · RETO,NÚMEROS,Tres generaciones sin impares,Respuesta: 4 años,"1) Si un número no tiene ningún divisor impar mayor que 1, solo puede formarse multiplicando por 2 (potencias de 2): 1, 2, 4, 8, 16, 32, 64.
+2) Sin usar el 64, los tres más grandes suman 32 + 16 + 8 = 56 < 100, así que Raquel tiene 64 años.
+3) Faltan 36 años: la única pareja de la lista que suma 36 es 32 + 4.
+
+Las edades son 64, 32 y 4 → la nieta tiene 4 años.","Los números que nunca se dividen entre impares mayores que 1 son justo los dobles sucesivos: 1, 2, 4, 8, 16, 32, 64...",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D27-R,27,SOLUCIÓN · DÍA 27,NIVEL 2 · RETO,ÁLGEBRA,El cofre de los piratas,Respuesta: 150 monedas,"1) Quitar 50 monedas quita 5 a cada pirata → hay 50 ÷ 5 = 10 piratas.
+2) Si hubiera 4 piratas menos (quedarían 6), cada uno recibiría 10 monedas extra: 6 × 10 = 60 monedas.
+3) Esas 60 monedas eran la parte de los 4 piratas que salieron → cada pirata tenía 60 ÷ 4 = 15 monedas.
+4) Total: 10 × 15 = 150 monedas.","Cuando un problema tiene dos escenarios hipotéticos, resuelve primero el más sencillo para descubrir el número de personas.",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D28-F,28,SOLUCIÓN · DÍA 28,NIVEL 1 · CALENTAMIENTO,NÚMEROS,Los triates y su hermano Pablo,Respuesta: A) 27,"Si restamos los 3 años extra de Pablo, las 4 edades quedarían iguales, así que (suma − 3) debe dividirse exactamente entre 4.
+
+Probamos: 27 − 3 = 24 (¡sí es múltiplo de 4! Los triates tienen 6 y Pablo 9).
+Con 28, 29, 30 y 40 al restar 3 obtenemos 25, 26, 27 y 37 (ninguno se divide entre 4).
+(Ojo: 6+6+6+9 = 27).",Igualar las cantidades quitando la ventaja convierte el problema en buscar un múltiplo exacto.,Siguiente historia: Solución del Reto →,,,
+D28-R,28,SOLUCIÓN · DÍA 28,NIVEL 2 · RETO,ARITMÉTICA,La máquina de canicas,Respuesta: 108 canicas,"En cada paso conviene apretar el botón que sume MÁS canicas:
+• Moneda 1: A → 16 (B daría 0).
+• Moneda 2: A (+16) → 32 (B solo daría +8).
+• Moneda 3: A o B dan +16 → 48.
+• Moneda 4: B (+24, la mitad de 48) → 72.
+• Moneda 5: B (+36, la mitad de 72) → 108 canicas.","Usa primero la suma fija para crecer rápido y deja el porcentaje multiplicador para el final, cuando ya tienes mucho.",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D29-R,29,SOLUCIÓN · DÍA 29,NIVEL 2 · RETO,ÁLGEBRA,La carrera de Tomás y Juan,Respuesta: 45 corredores,"Si quitamos a Tomás (o miramos a los otros corredores), Tomás tiene 1/2 adelante y 1/2 atrás; Juan tiene 3/4 adelante y 1/4 atrás.
+
+Entre la marca de Tomás (2/4) y la de Juan (3/4) hay 1/4 del total menos 1: son los 10 corredores intermedios más Juan (o Tomás) = 11 lugares.
+Si 1/4 de (total − 1) es 11, entonces total − 1 = 44 → 45 corredores.
+
+Comprobación: Tomás es el 23° (22 antes, 22 después); Juan es el 34° (33 antes = 3 × 11 después).",Dibujar las posiciones en una línea (mitad y tres cuartos) vuelve visual un problema que parecía de puro texto.,Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,
+D30-R,30,SOLUCIÓN · DÍA 30,NIVEL 2 · RETO,COMBINATORIA,El teléfono incompleto,Respuesta: 64 números,"1) Hay 7 espacios donde insertar el dígito faltante (_1_4_2_7_0_9_) y 10 dígitos posibles (0 al 9): 7 × 10 = 70 opciones.
+2) Pero al duplicar cualquiera de los 6 dígitos ya escritos, ponerlo a su izquierda o a su derecha genera el MISMO número (1142709, 1442709, 1422709, 1427709, 1427009 y 1427099).
+3) Restamos esos 6 repetidos: 70 − 6 = 64 números distintos.",A veces lo más fácil es contar de más con una regla simple y luego restar exactamente los casos repetidos.,Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,,

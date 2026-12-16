@@ -1,0 +1,94 @@
+﻿id,dia_num,dia_tag,nivel,area,titulo,respuesta,solucion,idea_clave,pie_story,cta_interaccion,archivo_figura,canva_media_id
+D01-R,01,SOLUCIÓN · DÍA 01,NIVEL 2 · RETO,GEOMETRÍA,Nueve rectángulos iguales,Respuesta: 76 cm,"1) Arriba caben 2 lados largos, así que el ancho total mide 2 × 10 = 20 cm.
+2) En la fila de en medio caben 5 lados cortos en esos mismos 20 cm, así que cada lado corto mide 20 ÷ 5 = 4 cm.
+3) La altura total es 4 + 10 + 4 = 18 cm.
+4) Perímetro = 20 + 20 + 18 + 18 = 76 cm.",Compara dos formas distintas de medir el mismo lado para descubrir medidas ocultas.,Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,d01_reto_sol.png,MAHdw6giKaI
+D03-F,03,SOLUCIÓN · DÍA 03,NIVEL 1 · CALENTAMIENTO,ÁLGEBRA,Los dardos de Diana,Respuesta: 12 puntos,"1) En la 1ª ronda, 3 dardos en el anillo claro dan 6 puntos → cada dardo ahí vale 2.
+2) En la 2ª ronda, 2 dardos afuera (4 pts) + 1 al centro = 8 puntos → el centro vale 4.
+3) En la 3ª ronda, los 3 dardos caen al centro: 3 × 4 = 12 puntos.","Cuando todas las piezas son iguales en una pista, despeja su valor primero y úsalo en la siguiente.",Siguiente historia: Solución del Reto →,,d03_facil_sol.png,MAHdw9Vs48Y
+D03-R,03,SOLUCIÓN · DÍA 03,NIVEL 2 · RETO,NÚMEROS,Calcomanías en la multiplicación,Respuesta: 6,"1) Las unidades cumplen: 3 × ★ termina en 2. El único dígito posible es 4 (3 × 4 = 12).
+2) Así, el segundo número es 24. Ahora buscamos ★3 × 24 = 3★2.
+3) Probando el primer dígito: 13 × 24 = 312 (con 23 × 24 = 552 ya se pasa).
+4) Los dígitos tapados son 1, 4 y 1 → su suma es 1 + 4 + 1 = 6.","En acertijos de multiplicaciones, empieza siempre mirando la última cifra (las unidades).",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,d03_reto_sol.png,MAHdw12bwI0
+D05-R,05,SOLUCIÓN · DÍA 05,NIVEL 2 · RETO,GEOMETRÍA,Dos triángulos en el rectángulo,Respuesta: 20 cm²,"La línea horizontal divide al rectángulo en dos bandas: una arriba y otra abajo.
+
+• En la banda de arriba, el triángulo sombreado ocupa exactamente la mitad del área.
+• En la banda de abajo, el triángulo sombreado también ocupa exactamente la mitad.
+
+Por eso, juntos son la mitad del rectángulo: 10 × 2 = 20 cm².",Todo triángulo apoyado en un lado de un rectángulo y con su punta en el lado opuesto mide exactamente la mitad del rectángulo.,Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,d05_reto_sol.png,MAHdw9SEiIo
+D06-F,06,SOLUCIÓN · DÍA 06,NIVEL 1 · CALENTAMIENTO,ARITMÉTICA,El cruce de tres casas,Respuesta: 18 km,"1) De Ana al cruce: 16 − 9 = 7 km.
+2) De Juan al cruce: 20 − 9 = 11 km.
+3) Entonces, de Ana a Juan (pasando por el cruce) hay:
+7 + 11 = 18 km.",Partir un recorrido largo en tramos desde el punto común vuelve todo inmediato.,Siguiente historia: Solución del Reto →,,d06_facil_sol.png,MAHdw1ZTKi4
+D06-R,06,SOLUCIÓN · DÍA 06,NIVEL 2 · RETO,ÁLGEBRA,La suma escondida del 3×3,Respuesta: 15,"1) Los números del 1 al 9 suman 1+2+3+4+5+6+7+8+9 = 45.
+2) Las 3 filas suman 45 y las 3 columnas también suman 45 → las 6 sumas juntas dan 90.
+3) Las 5 sumas conocidas suman 13 + 14 + 15 + 16 + 17 = 75.
+4) La sexta suma es 90 − 75 = 15.",Mirar la suma total permite resolver problemas sin saber cómo está acomodado cada dato.,Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,d06_reto_sol.png,MAHdw5l5BJw
+D07-F,07,SOLUCIÓN · DÍA 07,NIVEL 1 · CALENTAMIENTO,GEOMETRÍA,Escalera de 6 cuadritos,Respuesta: 12 cm,"Podemos contar por direcciones:
+• Orillas hacia abajo: 3 cm.
+• Orillas hacia arriba (los 'techitos'): juntas miden 3 cm.
+• Orillas a la izquierda: 3 cm, y a la derecha: 3 cm.
+
+Perímetro total = 3 + 3 + 3 + 3 = 12 cm.","En figuras escalonadas, las orillas de arriba suman lo mismo que la base, y las de los lados lo mismo que la altura.",Siguiente historia: Solución del Reto →,,d07_facil_sol.png,MAHdw5RWU8o
+D09-F,09,SOLUCIÓN · DÍA 09,NIVEL 1 · CALENTAMIENTO,ÁLGEBRA,Las balanzas de Rita y Dita,Respuesta: 5 kg,"1) La segunda balanza dice que Dita pesa 2 kg más que Rita.
+2) Si en la primera balanza quitamos esos 2 kg de ventaja, quedan 6 kg repartidos por igual entre las dos → Rita pesa 3 kg.
+3) Entonces Dita pesa 3 + 2 = 5 kg.
+Comprobación: 3 + 5 = 8 kg y 3 + 2 = 5 kg.","Cuando conoces la suma y la diferencia de dos cantidades, resta la diferencia y divide entre 2.",Siguiente historia: Solución del Reto →,,d09_facil_sol.png,MAHdw7OgeyI
+D09-R,09,SOLUCIÓN · DÍA 09,NIVEL 2 · RETO,GEOMETRÍA,Zigzag de siete triángulos,Respuesta: 40 cm,"En cualquier triángulo equilátero, sus 3 lados miden lo mismo.
+
+Por eso, en cada uno de los 7 triángulos, los 2 lados del zigzag miden exactamente el doble que su pedazo en la línea punteada.
+
+Al juntar los 7 triángulos, el zigzag completo mide el doble de la línea punteada: 2 × 20 = 40 cm.","Si la misma proporción (el doble) se cumple en cada pieza, también se cumple en el total.",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,d09_reto_sol.png,MAHdwztyEiU
+D11-F,11,SOLUCIÓN · DÍA 11,NIVEL 1 · CALENTAMIENTO,ARITMÉTICA,Cuadritos de tres colores,Respuesta: 3 cuadritos,"1) El rectángulo tiene 3 × 6 = 18 cuadritos en total.
+2) Azules (la tercera parte): 18 ÷ 3 = 6 cuadritos.
+3) Amarillos (la mitad): 18 ÷ 2 = 9 cuadritos.
+4) Rojos (el resto): 18 − 6 − 9 = 3 cuadritos.","Cuando las fracciones se refieren al mismo total, tradúcelas primero a cantidades enteras.",Siguiente historia: Solución del Reto →,,d11_facil_sol.png,MAHdw3E2Da8
+D12-F,12,SOLUCIÓN · DÍA 12,NIVEL 1 · CALENTAMIENTO,GEOMETRÍA,El cubo desdoblado de Hansel,"Respuesta: 4, 6 y 11","Si dejamos la cara 2 como base:
+• Las caras 1 y 3 se levantan frente a frente → 1 + 3 = 4.
+• La cara 4 queda como tapa, opuesta al 2 → 2 + 4 = 6.
+• Las caras 5 y 6 cierran el frente y atrás → 5 + 6 = 11.
+
+Las tres sumas son 4, 6 y 11.","En un molde de cubo, dos caras en fila separadas por un solo cuadro siempre quedan opuestas.",Siguiente historia: Solución del Reto →,,d12_facil_sol.png,MAHdw_wcMzA
+D14-F,14,SOLUCIÓN · DÍA 14,NIVEL 1 · CALENTAMIENTO,ÁLGEBRA,Mancha de tinta en la tabla,Respuesta: 15,"1) En la última columna, la suma de la fila de abajo con 2 da 10 → el número escondido en esa fila es 10 − 2 = 8.
+2) La estrella está en la fila del 8 y la columna del 7.
+3) Por tanto, la estrella vale 8 + 7 = 15.","En tablas incompletas, usa cualquier casilla visible para reconstruir los encabezados ocultos.",Siguiente historia: Solución del Reto →,,d14_facil_sol.png,MAHdw_kedAw
+D15-R,15,SOLUCIÓN · DÍA 15,NIVEL 2 · RETO,GEOMETRÍA,Dos círculos en un rectángulo,Respuesta: 4,"1) Como cada círculo toca el lado de arriba y el de abajo, su diámetro es 7, así que su radio mide 3.5.
+2) El centro izquierdo está a 3.5 de la pared izquierda, y el derecho a 3.5 de la pared derecha.
+3) La distancia entre los centros es 11 − 3.5 − 3.5 = 4.","En problemas con círculos que tocan paredes, marca siempre el radio desde el centro hasta cada punto de contacto.",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,d15_reto_sol.png,MAHdw4HA-is
+D17-F,17,SOLUCIÓN · DÍA 17,NIVEL 1 · CALENTAMIENTO,GEOMETRÍA,Cuadrado dentro de cuadrado,Respuesta: 50 cm²,"1) El cuadrado grande tiene área 10 × 10 = 100 cm².
+2) Si trazamos una cruz por los puntos medios, el cuadrado grande queda dividido en 8 triángulos iguales.
+3) El cuadrado sombreado usa exactamente 4 de esos 8 triángulos (la mitad): 50 cm².",Dividir una figura en piezas iguales revela áreas sin necesidad de usar fórmulas complicadas.,Siguiente historia: Solución del Reto →,,d17_facil_sol.png,MAHdw6rEzBE
+D19-F,19,SOLUCIÓN · DÍA 19,NIVEL 1 · CALENTAMIENTO,ÁLGEBRA,Las tiras de madera de Azucena,Respuesta: 4 cm,"1) Al traslapar 10 cm se 'pierden' 10 cm de largo, así que sin traslape las dos tiras juntas miden 50 + 10 = 60 cm (cada una mide 30 cm).
+2) Para que ahora midan 56 cm en total, debemos traslapar:
+60 − 56 = 4 cm.",Cada centímetro que se encima acorta la longitud total exactamente en ese mismo centímetro.,Siguiente historia: Solución del Reto →,,d19_facil_sol.png,MAHdw4Bw3Dk
+D20-R,20,SOLUCIÓN · DÍA 20,NIVEL 2 · RETO,GEOMETRÍA,La figura de 8 semicírculos,Respuesta: 16 cm²,"¡No hace falta usar π!
+
+1) Cada lado del cuadrado contiene 2 semicírculos de diámetro 2 cm → el cuadrado mide 4 cm por lado.
+2) Los 4 semicírculos que salen del cuadrado encajan exactito en los 4 huecos que entran.
+3) Al moverlos, formamos un cuadrado limpio de 4 × 4 = 16 cm².","Antes de calcular curvas con π, revisa si puedes recortar y reacomodar piezas en una figura sencilla.",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,d20_reto_sol.png,MAHdw7DUZek
+D22-F,22,SOLUCIÓN · DÍA 22,NIVEL 1 · CALENTAMIENTO,GEOMETRÍA,Dos rectángulos encajados,Respuesta: 24 m,"No necesitamos las medidas del rectángulo interior:
+• La base grande es 3 + 4 = 7 m más larga (eso suma 7 m arriba y 7 m abajo).
+• La altura grande es 2 + 3 = 5 m más alta (eso suma 5 m a la izquierda y 5 m a la derecha).
+
+Diferencia de perímetros = (2 × 7) + (2 × 5) = 14 + 10 = 24 m.","Para encontrar una diferencia, solo importa cuánto creció cada lado, no cuánto medía al inicio.",Siguiente historia: Solución del Reto →,,d22_facil_sol.png,MAHdw_3IUsc
+D22-R,22,SOLUCIÓN · DÍA 22,NIVEL 2 · RETO,NÚMEROS,Suma secreta de letras,Respuesta: X = 6,"1) Lo máximo posible es 9 + 9 + 99 = 117, menor que 200 → ZZZ tiene que ser 111 (Z = 1).
+2) Si Y fuera 8 o menos, como máximo tendríamos 9 + 9 + 88 = 106 < 111 → ¡Y tiene que ser 9!
+3) Entonces X + X + 99 = 111 → 2X = 12 → X = 6.
+Comprobación: 6 + 6 + 99 = 111.",Estimar el valor máximo posible (acotar) descubre al instante la primera cifra del resultado.,Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,d22_reto_sol.png,MAHdw8YM3O8
+D25-R,25,SOLUCIÓN · DÍA 25,NIVEL 2 · RETO,GEOMETRÍA,El cuadrado doblado al centro,Respuesta: 8 cm² (o 8 unidades²),"1) Al doblar la esquina al centro, la parte que se 'pierde' del área es un triángulo que mide la mitad de una cuarta parte del cuadrado, es decir, 1/8 del cuadrado.
+2) Como el área del pentágono y la del cuadrado son enteros consecutivos, su diferencia es 1.
+3) Entonces ese triangulito vale 1, y el cuadrado completo (8 triangulitos) mide 8.","Cuando dos áreas son enteros consecutivos, la pieza que se quitó tiene área exactamente igual a 1.",Mañana 9:30 AM nuevo reto · @omm_nl,Responde esta historia: A) 2 de 2 · B) 1 de 2 · C) Truco nuevo,d25_reto_sol.png,MAHdwzi0GZM
+D27-F,27,SOLUCIÓN · DÍA 27,NIVEL 1 · CALENTAMIENTO,GEOMETRÍA,De rectángulo a cuadrado,Respuesta: 60 cm,"1) Como 12 × 12 = 144, el cuadrado mide 12 cm de lado.
+2) Como salió de apilar dos mitades iguales, cada pieza mide 12 cm de largo y 6 cm de alto.
+3) Al ponerlas lado a lado de nuevo, el rectángulo original mide 24 cm × 6 cm.
+4) Perímetro = 24 + 24 + 6 + 6 = 60 cm.",Trabajar 'en reversa' (del resultado final al inicio) desarma muchos problemas geométricos.,Siguiente historia: Solución del Reto →,,d27_facil_sol.png,MAHdw-0I37s
+D29-F,29,SOLUCIÓN · DÍA 29,NIVEL 1 · CALENTAMIENTO,COMBINATORIA,Tres canguros sin vecinos,Respuesta: 10 maneras,"Numerando del 1 al 7, listamos en orden creciente sin números consecutivos:
+• Empezando en 1: (1,3,5), (1,3,6), (1,3,7), (1,4,6), (1,4,7), (1,5,7) → 6.
+• Empezando en 2: (2,4,6), (2,4,7), (2,5,7) → 3.
+• Empezando en 3: (3,5,7) → 1.
+
+Total: 6 + 3 + 1 = 10 maneras.",Numerar las casillas y listar en orden ascendente garantiza contar todo sin repetir ni olvidar casos.,Siguiente historia: Solución del Reto →,,d29_facil_sol.png,MAHdw76ZC30
+D30-F,30,SOLUCIÓN · DÍA 30,NIVEL 1 · CALENTAMIENTO,ÁLGEBRA,Cuatro pelotas en la balanza,Respuesta: D) A pesa el doble que D,"1) Total = 100+200+300+400 = 1000 g → en la 1ª balanza, A+B = C+D = 500 g.
+2) En la 2ª balanza, C = B+D, así que C es 300 g o 400 g.
+• Caso 1 (C=300): D=200, B=100, A=400 → A es el doble de D.
+• Caso 2 (C=400): D=100, B=300, A=200 → ¡A también es el doble de D!","Cuando existen dos soluciones posibles, la afirmación verdadera es la que se cumple en AMBOS casos.",Siguiente historia: Solución del Reto →,,d30_facil_sol.png,MAHdw9UtIWo
