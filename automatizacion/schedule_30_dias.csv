@@ -1,8 +1,8 @@
 ﻿pagina,fecha_cst,hora_cst,dia,slot,archivo_png,image_url,estado,ig_media_id,publicado_en_cst
 1,2026-12-16,09:00,0,D00_Bienvenida_1,001_D00_Bienvenida_1.jpg,https://oscrack01.github.io/omm-nl-stories/automatizacion/slides_jpg/001_D00_Bienvenida_1.jpg,MANUAL,,
 2,2026-12-16,09:01,0,D00_Guia_2,002_D00_Guia_2.jpg,https://oscrack01.github.io/omm-nl-stories/automatizacion/slides_jpg/002_D00_Guia_2.jpg,MANUAL,,
-3,2026-12-17,09:30,1,D01_0930_S1_Calentamiento,003_D01_0930_S1_Calentamiento.jpg,https://oscrack01.github.io/omm-nl-stories/automatizacion/slides_jpg/003_D01_0930_S1_Calentamiento.jpg,PENDIENTE,,
-4,2026-12-17,09:31,1,D01_0930_S2_Reto,004_D01_0930_S2_Reto.jpg,https://oscrack01.github.io/omm-nl-stories/automatizacion/slides_jpg/004_D01_0930_S2_Reto.jpg,PENDIENTE,,
+3,2026-12-17,09:30,1,D01_0930_S1_Calentamiento,003_D01_0930_S1_Calentamiento.jpg,https://oscrack01.github.io/omm-nl-stories/automatizacion/slides_jpg/003_D01_0930_S1_Calentamiento.jpg,PUBLICADO,17970208610987445,2026-12-17 09:39
+4,2026-12-17,09:31,1,D01_0930_S2_Reto,004_D01_0930_S2_Reto.jpg,https://oscrack01.github.io/omm-nl-stories/automatizacion/slides_jpg/004_D01_0930_S2_Reto.jpg,PUBLICADO,17906655057378854,2026-12-17 09:39
 5,2026-12-17,15:00,1,D01_1500_Hint,005_D01_1500_Hint.jpg,https://oscrack01.github.io/omm-nl-stories/automatizacion/slides_jpg/005_D01_1500_Hint.jpg,PENDIENTE,,
 6,2026-12-17,19:30,1,D01_1930_S1_SolCalentamiento,006_D01_1930_S1_SolCalentamiento.jpg,https://oscrack01.github.io/omm-nl-stories/automatizacion/slides_jpg/006_D01_1930_S1_SolCalentamiento.jpg,PENDIENTE,,
 7,2026-12-17,19:31,1,D01_1930_S2_SolReto,007_D01_1930_S2_SolReto.jpg,https://oscrack01.github.io/omm-nl-stories/automatizacion/slides_jpg/007_D01_1930_S2_SolReto.jpg,PENDIENTE,,
