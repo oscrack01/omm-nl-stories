@@ -129,6 +129,8 @@ def main():
                 "estado": "PENDIENTE",
                 "ig_media_id": "",
                 "publicado_en_cst": "",
+                "fb_estado": "PENDIENTE",
+                "fb_story_id": "",
             }
         )
 

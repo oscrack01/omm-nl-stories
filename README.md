@@ -1,6 +1,6 @@
 # Reto Diario OMM Nuevo León — 30 Días de Matemáticas en Instagram Stories
 
-Pipeline abierto y 100% automatizado para publicar **30 días consecutivos de retos matemáticos introductorios** en las historias de [@omm_nl](https://www.instagram.com/omm_nl/) (**Olimpiada Mexicana de Matemáticas en Nuevo León**).
+Pipeline abierto y 100% automatizado para publicar **30 días consecutivos de retos matemáticos introductorios** en las historias de [@omm_nl](https://www.instagram.com/omm_nl/) en Instagram y de la **Página de Facebook OMMNL** (**Olimpiada Mexicana de Matemáticas en Nuevo León**).
 
 El proyecto está pensado para acercar las matemáticas olímpicas a familias, estudiantes de primaria/secundaria y curiosos de cualquier edad — **sin fórmulas intimidantes y sin cuello de botella operativo** para el equipo organizador.
 
@@ -28,15 +28,15 @@ Cada día se publican automáticamente **5 Instagram Stories (`1080×1920`, form
 flowchart LR
     A["Canva (Proyecto único<br/>152 Stories 9:16)"] --> B["automatizacion/slides_jpg/<br/>152 JPGs sRGB 1080x1920"]
     B --> C["GitHub Pages<br/>(Hosting HTTPS público)"]
-    D["GitHub Actions<br/>(Cron Monterrey UTC-6)"] --> E["publicar_stories_ig.py<br/>Meta Graph API v22.0"]
+    D["cron-job.org<br/>(09:30, 15:00, 19:30 Monterrey)"] --> E["GitHub Actions<br/>publicar_stories_ig.py"]
     C --> E
-    E --> F["@omm_nl<br/>Instagram Stories"]
+    E --> F["Instagram @omm_nl<br/>+ Facebook OMMNL"]
     E --> G["schedule_30_dias.csv<br/>Marca PUBLICADO + commit"]
 ```
 
 1. **GitHub Pages** sirve públicamente los 152 archivos `.jpg` en perfil sRGB (`< 400 KB` cada uno, formato requerido por Meta).
-2. **GitHub Actions** ([`.github/workflows/publicar_stories_omm.yml`](.github/workflows/publicar_stories_omm.yml)) ejecuta [`publicar_stories_ig.py`](automatizacion/publicar_stories_ig.py) en cada bloque horario, con **crons de respaldo** 35 minutos después y una ventana de tolerancia de `90 min` para absorber cualquier retraso de los servidores gratuitos de GitHub.
-3. Cada vez que se publica una historia vía **Instagram Graph API oficial (`graph.facebook.com/v22.0`)**, el script registra de inmediato `PUBLICADO`, el `ig_media_id` y la hora exacta en [`schedule_30_dias.csv`](automatizacion/schedule_30_dias.csv) y hace `git push` automático para garantizar **cero duplicados**.
+2. **[cron-job.org](https://cron-job.org)** dispara puntualmente al minuto (`09:30`, `15:00` y `19:30` hora Monterrey) el workflow [`publicar_stories_omm.yml`](.github/workflows/publicar_stories_omm.yml) vía `workflow_dispatch` (evitando los retrasos del `cron` gratuito de GitHub).
+3. [`publicar_stories_ig.py`](automatizacion/publicar_stories_ig.py) publica cada diapositiva en **Instagram Stories** y en **Historias de la Página de Facebook** vía **Meta Graph API oficial (`graph.facebook.com/v22.0`)**, registrando de inmediato `PUBLICADO` y sus IDs en [`schedule_30_dias.csv`](automatizacion/schedule_30_dias.csv) con `git push` automático para garantizar **cero duplicados**.
 
 ---
 

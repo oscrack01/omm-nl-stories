@@ -1,30 +1,22 @@
-# Publicacion 100% automatica y gratuita de Instagram Stories para @omm_nl
-# Incluye cron principal + cron de respaldo (absorbe retrasos de GitHub Actions) y modo de prueba con 1 clic.
+# Publicacion 100% automatica en Instagram (@omm_nl) + Pagina de Facebook (OMMNL)
+# Disparado puntualmente desde cron-job.org (09:30, 15:00 y 19:30 hora Monterrey) o de forma manual.
 name: Publicar Stories Diarias OMMNL
 
 on:
-  schedule:
-    # Monterrey, Nuevo Leon (UTC-6 permanente):
-    - cron: "0 15 * * *"   # 09:00 CST (Dia 0 Bienvenida + Guia)
-    - cron: "30 15 * * *"  # 09:30 CST (Manana: Nivel 1 + Nivel 2)
-    - cron: "5 16 * * *"   # 10:05 CST (Respaldo manana por si hay retraso de cron)
-    - cron: "0 21 * * *"   # 15:00 CST (Intermedia: HINT / Motivacion)
-    - cron: "35 21 * * *"  # 15:35 CST (Respaldo 3:00 PM)
-    - cron: "30 1 * * *"   # 19:30 CST (Noche: Soluciones 1 + 2)
-    - cron: "5 2 * * *"    # 20:05 CST (Respaldo noche)
   workflow_dispatch:
     inputs:
       modo:
         description: "Accion a ejecutar"
         required: true
-        default: "check-auth"
+        default: "publicar"
         type: choice
         options:
-          - check-auth
-          - dry-run
           - publicar
+          - check-auth
+          - publicar-fb-pendientes
+          - dry-run
       ahora_cst:
-        description: "Solo para dry-run: fecha/hora Monterrey simulada (ej. 2026-12-20T09:30)"
+        description: "Solo para dry-run: fecha/hora Monterrey simulada (ej. 2026-12-17T15:00)"
         required: false
         default: ""
         type: string
@@ -53,18 +45,21 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Ejecutar publicador de Stories OMMNL
+      - name: Ejecutar publicador de Stories OMMNL (IG + FB)
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_API_HOST: ${{ vars.IG_API_HOST || 'graph.facebook.com' }}
           IG_GRAPH_VERSION: ${{ vars.IG_GRAPH_VERSION || 'v22.0' }}
+          PUBLICAR_FB: ${{ vars.PUBLICAR_FB || 'true' }}
         run: |
           MODO="${{ inputs.modo || 'publicar' }}"
           VENTANA="${{ inputs.ventana || '90' }}"
           AHORA="${{ inputs.ahora_cst }}"
           if [ "$MODO" = "check-auth" ]; then
             python automatizacion/publicar_stories_ig.py --check-auth
+          elif [ "$MODO" = "publicar-fb-pendientes" ]; then
+            python automatizacion/publicar_stories_ig.py --solo-fb-pendientes
           elif [ "$MODO" = "dry-run" ]; then
             if [ -n "$AHORA" ]; then
               python automatizacion/publicar_stories_ig.py --dry-run --ventana "$VENTANA" --ahora "$AHORA"
